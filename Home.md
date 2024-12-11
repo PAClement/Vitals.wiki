@@ -1,1 +1,1 @@
-Welcome to the FriendsStatus wiki!
+[Base de donnée](https://github.com/PAClement/FriendsStatus/wiki/Database)
