@@ -1,1 +1,1 @@
-[Base de donnée](https://github.com/PAClement/FriendsStatus/wiki/Database)
+Here the documentation of the project
